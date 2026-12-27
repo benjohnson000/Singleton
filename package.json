@@ -1,0 +1,10 @@
+{
+  "name": "com.benjohnson.singleton",
+  "version": "1.0.0",
+  "displayName": "Singleton",
+  "description": "A simple singleton implementation for Unity.",
+  "author": {
+    "name": "Ben Johnson",
+    "url": "https://benjohnson0.itch.io/"
+  }
+}
